@@ -1,0 +1,40 @@
+name: novustream_offline
+description: NovuStream offline app
+publish_to: 'none'
+version: 1.0.0+1
+
+environment:
+  sdk: ">=2.18.0 <4.0.0"
+
+dependencies:
+  flutter:
+    sdk: flutter
+  http: ^1.1.0
+  connectivity_plus: ^7.0.0
+  sqflite: ^2.2.0
+  path_provider: ^2.0.14
+  qr_flutter: ^4.1.0
+  intl: ^0.20.2
+  url_launcher: ^6.1.10
+  shared_preferences: ^2.1.1
+  encrypt: ^5.0.1
+  # nyx_printer_flutter:
+  #   path: ./nyx_printer_flutter
+
+
+
+  # printer packages commented until you confirm native setup:
+  # esc_pos_bluetooth: ^1.0.4
+  # esc_pos_utils: ^1.0.2
+
+flutter:
+  uses-material-design: true
+  assets:
+    - assets/images/client-sta.png
+    - assets/images/client-morong.png
+    - assets/json/starita_offline_data_v2.json
+    - assets/images/novulutions.png
+  fonts:
+    - family: Verdana
+      fonts:
+        - asset: assets/fonts/Verdana.ttf
